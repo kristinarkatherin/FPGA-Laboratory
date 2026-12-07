@@ -1,4 +1,4 @@
-# FPGAvivado_8x1-using-2x1-mux
+#  8x1-using-2x1-mux
 ## REG NUM :212226370001
 ## NAME :Kristina R Katherin
 ## EXPERIMENT – 1 Design and Implementation of 8×1 Multiplexer Using 2×1 Multiplexers
